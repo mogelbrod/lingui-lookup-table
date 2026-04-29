@@ -1,0 +1,28 @@
+{
+  "name": "lingui-lookup",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "build-serve": "npm run extract && vite build && vite preview",
+    "extract": "lingui extract --clean --overwrite"
+  },
+  "dependencies": {
+    "@lingui/core": "^6.0.0",
+    "@lingui/react": "^6.0.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5"
+  },
+  "devDependencies": {
+    "@lingui/cli": "^6.0.0",
+    "@lingui/format-po": "^6.0.0",
+    "@lingui/swc-plugin": "^6.0.0",
+    "@lingui/vite-plugin": "^6.0.0",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react-swc": "^4.3.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.10"
+  }
+}
