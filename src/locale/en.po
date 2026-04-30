@@ -14,46 +14,11 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. js-lingui-explicit-id
-#: src/index.tsx:104
-msgid "comp.2"
-msgstr "comp JSX <0>{value}</0>."
-
-#. js-lingui-explicit-id
 #: src/index.tsx:86
-msgid "table.3"
-msgstr "i18n._t {value}."
-
-#. js-lingui-explicit-id
-#: src/index.tsx:109
-msgid "comp.3"
-msgstr "i18n._t {value}."
-
-#. js-lingui-explicit-id
-#: src/index.tsx:125
-msgid "switch.3"
-msgstr "i18n._t {value}."
-
-#. js-lingui-explicit-id
-#: src/index.tsx:120
-msgid "switch.2"
-msgstr "switch JSX <0>{value}</0>."
-
-#. js-lingui-explicit-id
-#: src/index.tsx:80
 msgid "table.1"
 msgstr "t() macro"
 
 #. js-lingui-explicit-id
-#: src/index.tsx:101
-msgid "comp.1"
-msgstr "t() macro"
-
-#. js-lingui-explicit-id
-#: src/index.tsx:117
-msgid "switch.1"
-msgstr "t() macro"
-
-#. js-lingui-explicit-id
-#: src/index.tsx:82
+#: src/index.tsx:87
 msgid "table.2"
-msgstr "table JSX <0>{value}</0>."
+msgstr "table JSX <strong>{value}</strong>."
