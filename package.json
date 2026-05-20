@@ -15,10 +15,10 @@
     "react-dom": "^19.2.5"
   },
   "devDependencies": {
-    "@lingui/cli": "^6.0.0",
-    "@lingui/format-po": "^6.0.0",
+    "@lingui/cli": "^6.0.1",
+    "@lingui/format-po": "^6.0.1",
     "@lingui/swc-plugin": "^6.0.0",
-    "@lingui/vite-plugin": "^6.0.0",
+    "@lingui/vite-plugin": "^6.0.1",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react-swc": "^4.3.0",

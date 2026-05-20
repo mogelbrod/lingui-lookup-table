@@ -14,11 +14,6 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. js-lingui-explicit-id
-#: src/index.tsx:86
-msgid "table.1"
-msgstr "t() macro"
-
-#. js-lingui-explicit-id
-#: src/index.tsx:87
-msgid "table.2"
-msgstr "table JSX <strong>{value}</strong>."
+#: src/index.tsx:52
+msgid "test"
+msgstr "Link <a>Test</a>"
